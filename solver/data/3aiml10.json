@@ -1,0 +1,411 @@
+{
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "periodsPerDay": 6,
+  "blockSize": 2,
+  "teachers": [
+    "DC",
+    "MP",
+    "F8",
+    "F13",
+    "YJS",
+    "HN",
+    "LRS",
+    "DS",
+    "PC"
+  ],
+  "rooms": {
+    "theory": [
+      "NB-212",
+      "NB-213",
+      "NB-214",
+      "NB-301",
+      "NB-303"
+    ],
+    "lab": [
+      "L-503",
+      "L-504",
+      "L-505",
+      "L-506",
+      "L-509",
+      "L-510"
+    ]
+  },
+  "divisions": [
+    {
+      "name": "3AIML10",
+      "batches": [
+        "B1",
+        "B2"
+      ],
+      "subjects": [
+        {
+          "code": "DBMS",
+          "theoryTeacher": "DC",
+          "labTeacher": {
+            "B1": "MP",
+            "B2": "MP"
+          }
+        },
+        {
+          "code": "DSA",
+          "theoryTeacher": "F8",
+          "labTeacher": {
+            "B1": "F8",
+            "B2": "F8"
+          },
+          "altLabTeacher": "F13"
+        },
+        {
+          "code": "JP",
+          "theoryTeacher": "YJS",
+          "labTeacher": {
+            "B1": "YJS",
+            "B2": "YJS"
+          }
+        },
+        {
+          "code": "OS",
+          "theoryTeacher": "HN",
+          "labTeacher": {
+            "B1": "LRS",
+            "B2": "HN"
+          }
+        },
+        {
+          "code": "DM",
+          "theoryTeacher": "DS"
+        },
+        {
+          "code": "FCS",
+          "theoryTeacher": "PC"
+        }
+      ],
+      "weeklyRequirements": {
+        "theoryPeriods": {
+          "JP": 3,
+          "DSA": 3,
+          "DBMS": 2,
+          "DM": 3,
+          "FCS": 3,
+          "OS": 3
+        },
+        "labBlocksPerBatch": {
+          "DBMS": 1,
+          "DSA": 2,
+          "JP": 1,
+          "OS": 1
+        }
+      },
+      "fixedSlots": [
+        {
+          "day": "Wed",
+          "periods": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "label": "CODE CHEF"
+        },
+        {
+          "day": "Thu",
+          "periods": [
+            4,
+            5
+          ],
+          "label": "LIBRARY"
+        },
+        {
+          "day": "Sat",
+          "periods": [
+            4
+          ],
+          "label": "LIBRARY"
+        }
+      ],
+      "rules": {
+        "maxLabBlocksPerDay": 1,
+        "maxTheoryPerSubjectPerDay": 2
+      },
+      "currentTimetable": [
+        {
+          "division": "3AIML10",
+          "day": "Mon",
+          "period": 0,
+          "type": "theory",
+          "subject": "JP",
+          "teacher": "YJS",
+          "room": "NB-214"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Mon",
+          "period": 1,
+          "type": "theory",
+          "subject": "DSA",
+          "teacher": "F8",
+          "room": "NB-214"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Mon",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B1",
+          "subject": "DSA",
+          "teacher": "F8",
+          "room": "L-505"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Mon",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B2",
+          "subject": "OS",
+          "teacher": "HN",
+          "room": "L-506"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Mon",
+          "period": 4,
+          "type": "theory",
+          "subject": "OS",
+          "teacher": "HN",
+          "room": "NB-303"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Mon",
+          "period": 5,
+          "type": "theory",
+          "subject": "JP",
+          "teacher": "YJS",
+          "room": "NB-303"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Tue",
+          "period": 0,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B2",
+          "subject": "DSA",
+          "teacher": "F8",
+          "room": "L-509"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Tue",
+          "period": 0,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B1",
+          "subject": "JP",
+          "teacher": "YJS",
+          "room": "L-510"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Tue",
+          "period": 2,
+          "type": "theory",
+          "subject": "OS",
+          "teacher": "HN",
+          "room": "NB-212"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Tue",
+          "period": 3,
+          "type": "theory",
+          "subject": "FCS",
+          "teacher": "PC",
+          "room": "NB-212"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Tue",
+          "period": 4,
+          "type": "theory",
+          "subject": "DSA",
+          "teacher": "F8",
+          "room": "NB-301"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Tue",
+          "period": 5,
+          "type": "theory",
+          "subject": "DSA",
+          "teacher": "F8",
+          "room": "NB-301"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Thu",
+          "period": 0,
+          "type": "theory",
+          "subject": "DM",
+          "teacher": "DS",
+          "room": "NB-213"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Thu",
+          "period": 1,
+          "type": "theory",
+          "subject": "FCS",
+          "teacher": "PC",
+          "room": "NB-213"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Thu",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B2",
+          "subject": "DBMS",
+          "teacher": "MP",
+          "room": "L-503"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Thu",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B1",
+          "subject": "DSA",
+          "teacher": "F13",
+          "room": "L-504"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Fri",
+          "period": 0,
+          "type": "theory",
+          "subject": "DBMS",
+          "teacher": "DC",
+          "room": "NB-214"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Fri",
+          "period": 1,
+          "type": "theory",
+          "subject": "DM",
+          "teacher": "DS",
+          "room": "NB-214"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Fri",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B1",
+          "subject": "OS",
+          "teacher": "LRS",
+          "room": "L-505"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Fri",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B2",
+          "subject": "DSA",
+          "teacher": "F8",
+          "room": "L-506"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Fri",
+          "period": 4,
+          "type": "theory",
+          "subject": "OS",
+          "teacher": "HN",
+          "room": "NB-303"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Fri",
+          "period": 5,
+          "type": "theory",
+          "subject": "DM",
+          "teacher": "DS",
+          "room": "NB-303"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Sat",
+          "period": 0,
+          "type": "theory",
+          "subject": "DBMS",
+          "teacher": "DC",
+          "room": "NB-214"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Sat",
+          "period": 1,
+          "type": "theory",
+          "subject": "JP",
+          "teacher": "YJS",
+          "room": "NB-214"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Sat",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B1",
+          "subject": "DBMS",
+          "teacher": "MP",
+          "room": "L-505"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Sat",
+          "period": 2,
+          "type": "lab",
+          "blockPeriods": 2,
+          "batch": "B2",
+          "subject": "JP",
+          "teacher": "YJS",
+          "room": "L-506"
+        },
+        {
+          "division": "3AIML10",
+          "day": "Sat",
+          "period": 5,
+          "type": "theory",
+          "subject": "FCS",
+          "teacher": "PC",
+          "room": "NB-213"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Period clock times were too small to read reliably; the solver only needs slot indices (0-5 per day), so times are display-only.",
+    "Some cells are highlighted orange/green in the source; meaning unknown (possibly recent changes).",
+    "Source legend lists extra rooms (NB-404/405/406/409/411/113) that are not used in this division's timetable."
+  ]
+}

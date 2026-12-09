@@ -1,0 +1,90 @@
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1c2130;
+  --muted: #667085;
+  --line: #e3e6ef;
+  --accent: #4f46e5;
+  --accent-text: #ffffff;
+  --danger: #b42318;
+  --ok: #067647;
+  --fixed: #eceef4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1220;
+    --card: #181c2e;
+    --text: #e8eaf4;
+    --muted: #9aa3b8;
+    --line: #2a3047;
+    --accent: #818cf8;
+    --accent-text: #0f1220;
+    --danger: #f97066;
+    --ok: #47cd89;
+    --fixed: #232842;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45;
+}
+.wrap { max-width: 1280px; margin: 0 auto; padding: 24px 16px 64px; }
+header h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: 4px 0 20px; color: var(--muted); }
+.layout { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 1000px) { .layout { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.card h2 { margin: 0 0 10px; font-size: 1.05rem; }
+.hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 10px; }
+label.field { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; }
+input, select {
+  width: 100%; padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg); color: var(--text); font: inherit; font-size: 0.9rem;
+}
+input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+.table-scroll { overflow-x: auto; }
+table.inputs { border-collapse: collapse; width: 100%; min-width: 640px; }
+table.inputs th { text-align: left; font-size: 0.72rem; color: var(--muted); font-weight: 600; padding: 0 4px 6px; white-space: nowrap; }
+table.inputs td { padding: 3px 4px; }
+table.inputs td input { min-width: 56px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.row > * { flex: 0 0 auto; }
+.grow { flex: 1 1 140px !important; }
+button {
+  font: inherit; font-size: 0.9rem; cursor: pointer; padding: 8px 14px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--card); color: var(--text);
+}
+button:hover { border-color: var(--accent); }
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
+button.small { padding: 4px 9px; font-size: 0.8rem; }
+button:disabled { opacity: 0.6; cursor: wait; }
+.error { color: var(--danger); font-size: 0.9rem; margin-top: 8px; }
+.badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font-size: 0.8rem; background: var(--bg); }
+.badge.ok { color: var(--ok); border-color: var(--ok); }
+.badge.bad { color: var(--danger); border-color: var(--danger); }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.tabs button.on { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.grid-scroll { overflow-x: auto; }
+table.tt { border-collapse: separate; border-spacing: 4px; width: 100%; min-width: 680px; table-layout: fixed; }
+table.tt th { font-size: 0.78rem; color: var(--muted); font-weight: 600; padding: 4px; }
+table.tt th.p { width: 38px; }
+table.tt td { vertical-align: top; border-radius: 8px; padding: 6px 7px; font-size: 0.8rem; height: 66px; border: 1px solid var(--line); }
+table.tt td.empty { color: var(--muted); text-align: center; border-style: dashed; }
+table.tt td.fixed { background: var(--fixed); color: var(--muted); text-align: center; font-weight: 600; vertical-align: middle; }
+table.tt td.cls { color: #1c2130; }
+table.tt td b { display: block; font-size: 0.86rem; }
+table.tt td small { display: block; opacity: 0.8; }
+table.tt td .lab { margin-top: 2px; }
+.empty-state { color: var(--muted); text-align: center; padding: 40px 12px; }
+@media print {
+  body { background: #fff; color: #000; }
+  .no-print { display: none !important; }
+  .layout { display: block; }
+  .card { border: none; padding: 0; }
+  table.tt td.fixed { background: #eee; }
+}
