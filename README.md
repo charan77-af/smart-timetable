@@ -2,7 +2,7 @@
 
 Live demo: smart-timetable-gamma.vercel.app
 
-![https://1drv.ms/i/c/573E2E7877CD1001/IQAe8pRvUrBuT6NdCsWHsfItAZ4sV1jhW2gEn4sR1R45_Bg?e=Y8LHNL](screenshot.png)
+![c:\Users\amara\OneDrive\Pictures\Screenshots\Screenshot 2026-12-09 103725.png](screenshot.png)
 
 A web app that builds clash-free college timetables using a constraint solver
 (backtracking with forward checking and randomized restarts).
